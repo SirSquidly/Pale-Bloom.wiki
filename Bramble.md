@@ -23,13 +23,13 @@ Bramble can be found in small patches within pale gardens.
 Using bonemeal on a bramble will attempt to grow another bramble on a neighboring block.
 ## Usage
 ### Crafting 
-Bramble can be used to craft incense thorns.
+Bramble can be used to craft [[incense thorns|Incense Thorns]].
 ### Entity movement 
 Bramble deals 1 (![💔](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) damage every tick while entities are moving through it.
 ### Grafting 
-Bramble can be grafted onto pale moss cloaks using pale oak sap. Grafting a bramble adds the ability that deals 3 damage to any entity harming the wearer.
+Bramble can be grafted onto [[pale moss cloaks|Pale Moss Cloak]] using pale oak sap. Grafting a bramble adds the ability that deals 3 damage to any entity harming the wearer.
 ### Incense Thorns 
-Crafting incense thorns with four bramble imbues it with Strength.
+Crafting [[incense thorns|Incense Thorns]] with four bramble imbues it with Strength.
 
 ## History
 | Version | Changes       |
