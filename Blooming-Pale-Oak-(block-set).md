@@ -24,11 +24,11 @@ There are 2 blooming pale oak blocks:
 
 ## Obtaining
 ### Leaves
-When Blooming Pale Oak Leaves decay or are broken, there is a 5% chance to drop a _pale oak sapling, not a blooming sapling⁽¹⁾_. Fortune increases this chance to 6.25% at Fortune I, 8.33% at Fortune II, and 10% at Fortune III. Mining using Silk Touch or shears will not drop the sapling, as the leaf block is dropped as an item instead.
+When Blooming Pale Oak Leaves decay or are broken, there is a 5% chance to drop a _[[pale oak sapling|Pale Oak (block set)]], not a blooming sapling⁽¹⁾_. Fortune increases this chance to 6.25% at Fortune I, 8.33% at Fortune II, and 10% at Fortune III. Mining using Silk Touch or shears will not drop the sapling, as the leaf block is dropped as an item instead.
 ### Natural generation
 Blooming pale oak leaves generate naturally as part of blooming pale oak trees.
 ### Crafting
-Blooming pale oak saplings can be crafted using 2 pale oak saplings and 1 pale oak sap, which crafts 2.
+Blooming pale oak saplings can be crafted using 2 pale oak saplings and 1 [[pale oak sap]], which crafts 2.
 
 ## Usage
 ### Growing trees 
