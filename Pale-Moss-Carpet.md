@@ -21,7 +21,7 @@ Pale moss carpets mined without tools.
 ### Natural generation
 Pale moss carpets can be found all over the pale gardens.
 ### Crafting
-Pale moss carpets can be crafted using 2 pale moss blocks, for 3.
+Pale moss carpets can be crafted using 2 [[pale moss blocks|Pale Moss Block]], for 3.
 ### Post-generation
 Using bonemeal on a [[pale moss block|Pale Moss Block]] has a chance to grow pale moss carpets atop nearby blocks.
 
