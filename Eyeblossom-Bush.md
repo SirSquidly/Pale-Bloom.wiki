@@ -27,6 +27,7 @@ Eyeblossom bushes are created by pollenheads hybridizing nearby rose bushes whil
 ### Opening and Closing
 <img align="right" img src='https://i.imgur.com/PItHSOa.png' width='100'>
 Eyeblossom bushes open during the night and close during the day, emitting multiple particles. A nearby eyeblossom opening can also cause an eyeblossom bush to open or close.
+
 ### Crafting 
 Eyeblossom bushes can be used to craft 3 closed eyeblossoms.
 ### Incense Thorns 
