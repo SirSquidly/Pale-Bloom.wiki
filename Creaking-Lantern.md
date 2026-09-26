@@ -19,12 +19,11 @@ A creaking lantern is a block that prevents creakings from targeting the player 
 ### Breaking
 Creaking lanterns can be mined without tools, always dropping itself as an item.
 ### Crafting
-Creaking lanterns can be crafted using a carved pale pumpkin, 3 open eyeblossoms, and 1 amber valve.
-
+Creaking lanterns can be crafted using a [[carved pale pumpkin|Pale Pumpkin (block set)]], 3 [[open eyeblossoms|Eyeblossom]], and 1 [[amber valve|Amber Valve]].
 ## Usage
 ### Awakened
 <img align="right" img src='https://i.imgur.com/4m5mcNY.png' width='100'>
-At night, the creaking lantern can become awakened during a block random tick. A nearby eyeblossom opening can also cause a creaking lantern to become lucid.
+At night, the creaking lantern can become awakened during a block random tick. A nearby [[eyeblossom|Eyeblossom]] opening can also cause a creaking lantern to become lucid.
 
 During the day, the creaking lantern becomes dormant. A nearby eyeblossom closing can also cause it to become dormant.
 
