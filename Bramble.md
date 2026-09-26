@@ -1,0 +1,37 @@
+
+| Bramble                                                                    |
+| -------------------------------------------------------------------------- |
+| <img align="center" img src='https://i.imgur.com/4b8p0C2.png' width='200'> |
+
+| Property         | Value                       |
+| ---------------- | --------------------------- |
+| Renewable        | Yes                         |
+| Stackable        | Yes (64)                    |
+| Tool             | Any Tool                    |
+| Blast resistance | 0.1                         |
+| Hardness         | 0.1                         |
+| Flammable        | No                          |
+| Map color        | GREEN_STAINED_HARDENED_CLAY |
+
+Bramble is a plant block that deals damage to entities moving through them.
+## Obtaining
+### Breaking
+Bramble can be mined without tools, always dropping itself as an item.
+### Natural generation
+Bramble can be found in small patches within pale gardens.
+### Post-generation
+Using bonemeal on a bramble will attempt to grow another bramble on a neighboring block.
+## Usage
+### Crafting 
+Bramble can be used to craft incense thorns.
+### Entity movement 
+Bramble deals 1 (![💔](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) damage every tick while entities are moving through it.
+### Grafting 
+Bramble can be grafted onto pale moss cloaks using pale oak sap. Grafting a bramble adds the ability that deals 3 damage to any entity harming the wearer.
+### Incense Thorns 
+Crafting incense thorns with four bramble imbues it with Strength.
+
+## History
+| Version | Changes       |
+| ------- | ------------- |
+| 1.0.0   | Added Bramble |
