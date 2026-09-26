@@ -13,15 +13,15 @@
 | Flammable        | No       |
 | Map color        | GRASS    |
 
-An eyeblossom bush is a tall flower variant of eyeblossoms. It opens during the night exposing its many "eyes", while closing during the day.
+An eyeblossom bush is a tall flower variant of [[eyeblossoms|Eyeblossom]]. It opens during the night exposing its many "eyes", while closing during the day.
 ## Obtaining
 
 ### Breaking
 Eyeblossom bushes can be mined without tools, always dropping itself as an item.
 ### _Natural generation⁽¹⁾_
-Eyeblossom bushes can be found rarely within pale gardens, atop grass and pale moss.
+Eyeblossom bushes can be found rarely within pale gardens, atop grass and [[pale moss|Pale Moss Block]].
 ### Hybridization
-Eyeblossom bushes are created by pollenheads hybridizing nearby rose bushes while awakened. 
+Eyeblossom bushes are created by [[pollenheads|Pollenhead]] hybridizing nearby rose bushes while awakened. 
 
 ## Usage
 ### Opening and Closing
@@ -31,7 +31,7 @@ Eyeblossom bushes open during the night and close during the day, emitting multi
 ### Crafting 
 Eyeblossom bushes can be used to craft 3 closed eyeblossoms.
 ### Incense Thorns 
-Crafting incense thorns with four eyeblossom bushes imbues it with Poison.
+Crafting [[incense thorns|Incense Thorns]] with four eyeblossom bushes imbues it with Poison.
 
 ## History
 | Version | Changes                 |
