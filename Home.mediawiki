@@ -26,3 +26,18 @@ Blocks:
 * [[Seed Bomb]]
 * [[Stiffpod]]
 * [[Sucker Root Nodule]]
+
+Items:
+* [[Amber Valve]]
+* [[Gardengrafted Axe]]
+* [[Gardengrafted Hoe]]
+* [[Gardengrafted Pickaxe]]
+* [[Gardengrafted Shovel]]
+* [[Gardengrafted Sword]]
+* [[Nightlight Bulb]]
+* [[Pale Creeper Husk]]
+* [[Pale Moss Cloak]]
+* [[Pale Oak Sap]]
+* [[Pale Pumpkin Pie]]
+* [[Resin Brick]]
+* [[Weird Root]]
