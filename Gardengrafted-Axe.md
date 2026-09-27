@@ -16,6 +16,7 @@
 
 A gardengrafted axe is a variant of axe that becomes awakened at night, increasing its mining efficiency, increasing its mining level, repairing itself using resin from [[resin bulbs|Resin Bulb]], and gaining the ability to explode mined logs into a burst of thorns.
 
+## Obtaining
 ### Crafting
 A gardengrafted axe can be crafted using 1 wooden axe, 4 [[pale oak sap|Pale Oak Sap]], 2 [[amber valves|Amber Valve]], and 2 [[weird roots|Weird Root]]. After crafting, 4 empty glass bottles remain in the crafting grid.
 ## Usage
