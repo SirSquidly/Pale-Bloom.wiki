@@ -8,15 +8,15 @@
 | Renewable         | Yes                                                                                                                                                                                                                                                                  |
 | Stackable         | Yes (64)                                                                                                                                                                                                                                                             |
 
-A resin brick is an item used to craft resin bricks.
+A resin brick is an item used to craft [[resin bricks|Resin Bricks (block set)]].
 ## Obtaining
 
 ### Smelting
-Resin clumps can be smelted to produce resin bricks.
+[[Resin clumps|Resin Clump]] can be smelted to produce resin bricks.
 
 ## Usage
 ### Crafting 
-4 resin bricks can be used to craft resin bricks.
+4 resin bricks can be used to craft [[resin bricks|Resin Bricks (block set)]].
 
 ## History
 | Version | Changes           |
