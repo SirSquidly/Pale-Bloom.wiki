@@ -13,11 +13,12 @@
 | Renewable         | Yes                                                                                                                                                                                                                                                                  |
 | Stackable         | Yes (64)                                                                                                                                                                                                                                                             |
 
+
 A pale pumpkin pie is a food item that grants Amber Eyes when consumed.
 ## Obtaining
 
 ### Crafting
-A pale pumpkin pie can be crafted using 1 pale carved pumpkin, 1 nightlight bulb, and 1 egg.
+A pale pumpkin pie can be crafted using 1 [[pale carved pumpkin|Pale Pumpkin (block set)]], 1 [[nightlight bulb|Nightlight Bulb]], and 1 egg.
 
 ## Usage
 ### Food
