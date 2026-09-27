@@ -54,7 +54,6 @@ The following blocks can be hybridized:
 | Peony            | [[Pallid]]                                                   |
 | Birch Sapling    | [[Peeping Birch Sapling\|Peeping Birch (block set)]]         |
 | Dark Oak Sapling | [[Pale Oak Sapling\|Pale Oak (block set)]]                   |
-| Pale Oak Sapling | [[Blooming Pale Oak Sapling\|Blooming Pale Oak (block set)]] |
 | Dandelion        | [[Pale Petals]]                                              |
 | Poppy            | [[Pale Petals]]                                              |
 | Blue Orchid      | [[Pale Petals]]                                              |
@@ -74,6 +73,7 @@ Pale Petals are always placed in a random quantity and rotation
 | Version | Changes           |
 | ------- | ----------------- |
 | 1.0.0   | Added Pollenheads |
+| 1.1.0   | Pollenheads no longer convert [[Pale Oak Saplings\|Pale Oak (block set)]] into [[Blooming  Pale Oak Saplings\|Blooming Pale Oak (block set)]] |
 
 ## Trivia
 * Pollenheads are inspired by the spathe of queen palm trees, which are woody sheaths that protect the palm's flower clusters, before splitting open to release thousands of yellow flowers. 
