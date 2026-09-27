@@ -7,7 +7,7 @@
 | ---------------- | --------------------------- |
 | Renewable        | Yes                         |
 | Stackable        | Yes (64)                    |
-| Tool             | Any Tool                    |
+| Tool             | Shears                      |
 | Blast resistance | 0.1                         |
 | Hardness         | 0.1                         |
 | Flammable        | No                          |
@@ -16,7 +16,7 @@
 Bramble is a plant block that deals damage to entities moving through them.
 ## Obtaining
 ### Breaking
-Bramble can be mined without tools, always dropping itself as an item.
+Bramble can be mined without tools, although only drops itself if mined using shears.
 ### Natural generation
 Bramble can be found in small patches within pale gardens.
 ### Post-generation
@@ -32,6 +32,7 @@ Bramble can be grafted onto [[pale moss cloaks|Pale Moss Cloak]] using pale oak 
 Crafting [[incense thorns|Incense Thorns]] with four bramble imbues it with Strength.
 
 ## History
-| Version | Changes       |
-| ------- | ------------- |
-| 1.0.0   | Added Bramble |
+| Version | Changes                                       |
+| ------- | --------------------------------------------- |
+| 1.0.0   | Added Bramble                                 |
+| 1.1.0   | Bramble now can only be obtained using Shears |
