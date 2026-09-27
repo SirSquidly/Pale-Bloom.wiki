@@ -25,6 +25,7 @@ Blocks:
 * [[Resin Clump]]
 * [[Seed Bomb]]
 * [[Stiffpod]]
+* [[Sucker Roots]]
 * [[Sucker Root Nodule]]
 
 Items:
