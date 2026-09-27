@@ -8,7 +8,7 @@
 | Renewable         | Yes                                                                                                                                                                                                                                                                  |
 | Stackable         | Yes (64)                                                                                                                                                                                                                                                             |
 
-A pale creeper husk is an item used for crafting pale moss cloaks and many other items.
+A pale creeper husk is an item used for crafting [[pale moss cloaks|Pale Moss Cloak]] and many other items.
 ## Obtaining
 
 ### Mob drops
@@ -17,9 +17,9 @@ Pale creepers drop 0-1 pale creeper husks upon death. The maximum is increased b
 
 ## Usage
 ### Crafting 
-Pale creeper husks can be used to craft pale moss cloaks, seed bombs, and can be used as a substitute for paper.
+Pale creeper husks can be used to craft [[pale moss cloaks|Pale Moss Cloak]], [[seed bombs|Seed Bomb]], and can be used as a substitute for paper.
 ### Grafting 
-Pale creeper husks can be grafted onto pale moss cloaks using pale oak sap. Grafting a pale creeper husk adds the ability causing _Creeper-related entities⁽¹⁾_ to not target the wearer unless attacked first.
+Pale creeper husks can be grafted onto [[pale moss cloaks|Pale Moss Cloak]] using pale oak sap. Grafting a pale creeper husk adds the ability causing _Creeper-related entities⁽¹⁾_ to not target the wearer unless attacked first.
 
 
 ## History
