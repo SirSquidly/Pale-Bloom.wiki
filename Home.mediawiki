@@ -42,3 +42,7 @@ Items:
 * [[Pale Pumpkin Pie]]
 * [[Resin Brick]]
 * [[Weird Root]]
+
+Mechanics:
+* [[Gardengrafted Tools]]
+* [[Resin Flow]]
