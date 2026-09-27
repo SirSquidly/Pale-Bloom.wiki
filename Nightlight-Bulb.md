@@ -17,15 +17,15 @@ A nightlight bulb is a food item that grants Amber Eyes when consumed.
 ## Obtaining
 
 ### Harvesting
-A nightlight bulb can be collected from fully grown nightlights without breaking the plant. This is done by using the nightlight.
+A nightlight bulb can be collected from fully grown [[nightlights|Nightlight]] without breaking the plant. This is done by using the nightlight.
 
 ## Usage
 ### Crafting 
-Nightlight bulbs can be used to craft pale pumpkin pies, glass, or incense thorns with speed.
+Nightlight bulbs can be used to craft [[pale pumpkin pies|Pale Pumpkin Pie]], or glass.
 ### Food
 Eating a nightlight bulb restores 4 (![🍗](https://minecraft.wiki/images/Hunger_%28icon%29.png?7cd55)![🍗](https://minecraft.wiki/images/Hunger_%28icon%29.png?7cd55)) hunger and 2.4 hunger saturation, and _gives Amber Eyes for 15 seconds⁽¹⁾._
 ### Incense Thorns 
-Crafting incense thorns with four nightlight bulbs imbues it with Speed.
+Crafting [[incense thorns|Incense Thorns]] with four nightlight bulbs imbues it with Speed.
 
 ## History
 | Version | Changes                |
