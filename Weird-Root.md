@@ -14,7 +14,7 @@
 | Stackable         | No                                                                          |
 
 
-A weird root is a food item used to make gardengrafted tools and potions of Amber Eyes.
+A weird root is a food item used to make [[gardengrafted tools|Gardengrafted Tools]] and potions of Amber Eyes.
 ## Obtaining
 
 ### Harvesting
@@ -22,7 +22,7 @@ A weird root is a food item used to make gardengrafted tools and potions of Ambe
 
 ## Usage
 ### Crafting 
-Weird roots can be used to craft all gardengrafted tools.
+Weird roots can be used to craft all [[gardengrafted tools|Gardengrafted Tools]].
 ### Food
 Eating a weird root restores 2 (![🍗](https://minecraft.wiki/images/Hunger_%28icon%29.png?7cd55)) hunger and 1.6 hunger saturation, and gives Amber Eyes for 2 minutes.
 ### Grafting 
