@@ -27,8 +27,9 @@ Pallids are created by [[pollenheads|Pollenhead]] hybridizing nearby peony while
 ### Opening and Closing
 <img align="right" img src='https://i.imgur.com/cBMF4Cj.png' width='100'>
 Pallids open during the night and close during the day. A nearby [[eyeblossom|Eyeblossom]] opening can also cause a pallid to open or close.
+
 ### Incense Thorns 
-Crafting incense thorns with four pallids imbues it with Weakness.
+Crafting [[incense thorns|Incense Thorns]] with four pallids imbues it with Weakness.
 
 ## History
 | Version | Changes      |
