@@ -18,7 +18,7 @@ A weird root is a food item used to make gardengrafted tools and potions of Ambe
 ## Obtaining
 
 ### Harvesting
-Sucker root nodules can be mined for a 50% chance to drop a weird root. If the sucker root nodule is mined with Silk Touch, it drops the block rather than any drops.
+[[Sucker root nodules|Sucker Root Nodule]] can be mined for a 50% chance to drop a weird root. If the sucker root nodule is mined with Silk Touch, it drops the block rather than any drops.
 
 ## Usage
 ### Crafting 
@@ -26,9 +26,9 @@ Weird roots can be used to craft all gardengrafted tools.
 ### Food
 Eating a weird root restores 2 (![🍗](https://minecraft.wiki/images/Hunger_%28icon%29.png?7cd55)) hunger and 1.6 hunger saturation, and gives Amber Eyes for 2 minutes.
 ### Grafting 
-Weird roots can be grafted onto pale moss cloaks using pale oak sap. Grafting a weird root adds an ability increasing the armor of the pale moss cloak by 4.
+Weird roots can be grafted onto [[pale moss cloaks|Pale Moss Cloak]] using [[pale oak sap|Pale Oak Sap]]. Grafting a weird root adds an ability increasing the armor of the pale moss cloak by 4.
 ### Incense Thorns 
-Crafting incense thorns with four weird roots imbues it with Regeneration.
+Crafting [[incense thorns|Incense Thorns]] with four weird roots imbues it with Regeneration.
 ### Brewing ingredient
 Weird roots can be used to brew a potion of Amber Eyes from an awkward potion.
 
