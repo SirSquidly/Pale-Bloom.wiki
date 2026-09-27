@@ -17,7 +17,7 @@ Amber valves can be obtained by mining naturally-generated [[creaking hearts|Cre
 
 ## Usage
 ### Crafting 
-Amber valves can be used to craft [[resin bulbs|Resin Bulb]], [[reaping willow saplings|Reaping Willow Sapling]], [[pollenheads|Pollenhead]], [[pale oak hollows|Pale Oak Hollow]], [[nightlights|Nightlight]], [[incense thorns]], inactive mannequins, gardencrafted tools, and [[creaking lanterns|creaking lantern]].
+Amber valves can be used to craft [[resin bulbs|Resin Bulb]], [[reaping willow saplings|Reaping Willow Sapling]], [[pollenheads|Pollenhead]], [[pale oak hollows|Pale Oak Hollow]], [[nightlights|Nightlight]], [[incense thorns]], inactive mannequins, [[gardengrafted tools|Gardengrafted Tools]], and [[creaking lanterns|creaking lantern]].
 
 
 ## History
