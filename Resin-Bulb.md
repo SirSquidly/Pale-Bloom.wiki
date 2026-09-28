@@ -60,11 +60,11 @@ The following blocks provide resin:
 If a resin bulb is full, no resin will be harvested as the bulb instead emits particles flowing upward.
 
 ### Creaking hearts 
-At night, a resin bulb searches for an active [[creaking heart|Creaking Heart]] every 15 seconds. Each attempt checks every block within a 21x21x21 area centered on the bulb. A creaking heart must be active and have a creaking to provide resin.
+At night, a resin bulb searches for an active [[creaking heart|Creaking Heart]] every 15 seconds. The search checks blocks within a 7x7x7 area centered on the bulb using taxicab distance, forming a diamond shaped area. A creaking heart must be active and have a summoned creaking to provide resin. If no valid heart is found, the resin bulb must wait 45 seconds before attempting another search.
 
-If a valid creaking heart is found, the resin bulb collects 8 resin from it.
-### Hoppers, minecarts with hoppers, and droppers
-Hoppers, minecarts with hoppers, and droppers can insert [[resin clumps|Resin Clump]] into a resin bulb. Resin clumps are added directly to the stored resin in the bulb, capped by the max capacity of 64 resin per bulb.
+Once a valid creaking heart is found, the resin bulb rechecks that heart for future harvest attempts.
+
+A valid creaking heart provides 8 resin when harvested.
 
 ## Resin Flow
 Resin bulbs supply Resin to nearby plants, items, and entities that require it. These features search for nearby resin bulbs and draw Resin from the nearest available bulbs.
@@ -75,6 +75,8 @@ See [[Resin Flow]] for more information.
 | Version | Changes           |
 | ------- | ----------------- |
 | 1.0.0   | Added Resin Bulbs |
+| 1.1.0   | Resin Bulbs now only check for Creaking Hearts in a 7x7x7 taxicab distance.<br>Found Creaking Hearts are now cached and rechecked during future harvest attempts.<br>Failed searches for a Creaking Heart now put the search on a 45 second cooldown. |
+
 
 
 ***
